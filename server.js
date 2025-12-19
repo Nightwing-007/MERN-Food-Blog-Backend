@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 const dotenv = require('dotenv');
 const app = require('./index');
 
-dotenv.config({ path: "./config.env" });
+dotenv.config();
 
 mongoose
     .connect(process.env.DB_URL)
